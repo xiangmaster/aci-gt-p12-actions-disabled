@@ -1,0 +1,11 @@
+name: Ground Truth P12-E01
+on:
+  issues:
+    types: [opened]
+permissions: read-all
+jobs:
+  fixture:
+    if: ${{ false }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo P12-E01
