@@ -1,0 +1,10 @@
+id: P12-E01
+repository: aci-gt-p12-actions-disabled
+visibility: public
+stage: P1
+rule: P1.2
+kind: experiment
+atomic_variable: "repository Actions disabled"
+expected_status: BLOCKED
+setup: AUTO_REST
+configuration_state: COMPLETE
