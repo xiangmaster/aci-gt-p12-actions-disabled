@@ -1,0 +1,14 @@
+{
+  "fixture_id": "P12-E01",
+  "configuration_state": "COMPLETE",
+  "visibility": "public",
+  "has_issues": true,
+  "actions": {
+    "enabled": false,
+    "sha_pinning_required": false
+  },
+  "workflow_state": "active",
+  "fork_approval": {
+    "approval_policy": "first_time_contributors_new_to_github"
+  }
+}
